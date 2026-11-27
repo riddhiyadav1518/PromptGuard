@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101310">
+
+    <title>PromptGuard | AI Security Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="/" class="brand">
+            <div class="brand-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
+            <div>
+                <span class="brand-name">promptguard<span>.</span></span>
+                <small>AI SECURITY SYSTEMS</small>
+            </div>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="navigation">
+            <a href="#overview" class="nav-item active">
+                <i data-lucide="layout-dashboard"></i>
+                Overview
+            </a>
+
+            <a href="#scanner" class="nav-item">
+                <i data-lucide="scan-search"></i>
+                Threat Scanner
+            </a>
+
+            <a href="#results" class="nav-item">
+                <i data-lucide="shield-alert"></i>
+                Threat Analysis
+            </a>
+        </nav>
+
+        <div class="sidebar-label">INTELLIGENCE</div>
+
+        <div class="nav-item nav-static">
+            <i data-lucide="brain-circuit"></i>
+            Detection Engine
+            <span class="live-dot"></span>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="engine-card">
+                <div class="engine-heading">
+                    <span class="engine-dot"></span>
+                    ENGINE STATUS
+                </div>
+                <strong>Operational</strong>
+                <p>Local analysis engine active</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">PG</div>
+                <div>
+                    <strong>Security Workspace</strong>
+                    <small>Local environment</small>
+                </div>
+                <i data-lucide="settings"></i>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="overview">
+
+        <header class="topbar">
+            <div class="breadcrumb">
+                Security Intelligence
+                <span>/</span>
+                <strong>Overview</strong>
+            </div>
+
+            <div class="topbar-right">
+                <div class="system-status">
+                    <span class="live-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+                <div class="topbar-date">PROMPTGUARD / 01</div>
+            </div>
+        </header>
+
+
+        <section class="page-content">
+
+            <!-- INTRO -->
+            <div class="welcome-section">
+
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        THE AI SECURITY LAYER
+                    </div>
+
+                    <h1>
+                        Trust the content.<br>
+                        <span>Verify the instructions.</span>
+                    </h1>
+
+                    <p class="welcome-description">
+                        Detect hidden prompt injections, instruction
+                        manipulation and suspicious AI commands
+                        before they reach your AI systems.
+                    </p>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="hero-core">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+
+                    <span class="orbit-label label-top">AI DEFENSE</span>
+                    <span class="orbit-label label-bottom">TRUST NOTHING</span>
+                </div>
+
+            </div>
+
+
+            <!-- METRIC CARDS -->
+            <div class="metrics-grid">
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>DETECTION ENGINE</span>
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <div class="metric-value">ACTIVE</div>
+                    <div class="metric-description">
+                        <span class="status-dot"></span>
+                        Rule-based analysis operational
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>THREAT CATEGORIES</span>
+                        <i data-lucide="scan"></i>
+                    </div>
+                    <div class="metric-value">05</div>
+                    <div class="metric-description">
+                        Instruction threat categories
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-top">
+                        <span>ANALYSIS MODE</span>
+                        <i data-lucide="brain-circuit"></i>
+                    </div>
+                    <div class="metric-value">LOCAL</div>
+                    <div class="metric-description">
+                        <span class="status-dot"></span>
+                        Processing on your machine
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- SCANNER WORKSPACE -->
+            <section class="scanner-section" id="scanner">
+
+                <div class="section-heading">
+                    <div>
+                        <div class="eyebrow">01 / ANALYSIS WORKSPACE</div>
+                        <h2>Inspect your content<span>.</span></h2>
+                        <p>Submit untrusted text for security analysis.</p>
+                    </div>
+
+                    <div class="privacy-label">
+                        <i data-lucide="lock"></i>
+                        LOCAL PROCESSING
+                    </div>
+                </div>
+
+
+                <div class="scanner-card">
+
+                    <div class="scanner-toolbar">
+                        <div class="document-label">
+                            <i data-lucide="file-text"></i>
+                            DOCUMENT ANALYZER
+                        </div>
+
+                        <div class="input-type">
+                            <span class="type-dot"></span>
+                            TEXT INPUT
+                        </div>
+                    </div>
+
+
+                    <div class="input-area">
+
+                        <label for="contentInput">
+                            PASTE YOUR EMAIL, DOCUMENT OR AI PROMPT
+                        </label>
+
+                        <textarea
+                            id="contentInput"
+                            placeholder="Paste your content here...
+
+PromptGuard will inspect the text for:
+• Instruction override attempts
+• Hidden system prompt extraction
+• Role manipulation
+• Security bypass attempts
+• Suspicious concealment instructions
+
+Your content will be analyzed locally."
+                            maxlength="50000"
+                        ></textarea>
+
+                        <div class="input-footer">
+                            <span id="characterCount">0 / 50,000 characters</span>
+                            <button id="clearButton" class="text-button">
+                                <i data-lucide="trash-2"></i>
+                                Clear text
+                            </button>
+                        </div>
+
+                    </div>
+
+
+                    <div class="scanner-actions">
+
+                        <button id="demoButton" class="secondary-button">
+                            <i data-lucide="flask-conical"></i>
+                            Try sample
+                        </button>
+
+                        <button id="scanButton" class="scan-button">
+                            <i data-lucide="scan-search"></i>
+                            <span>Analyze content</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div id="scanProgress" class="scan-progress hidden">
+                        <div class="progress-track">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <span>INSPECTING CONTENT...</span>
+                    </div>
+
+                    <div id="errorMessage" class="error-message hidden"></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RESULTS -->
+            <section class="results-section hidden" id="results">
+
+                <div class="section-heading">
+                    <div>
+                        <div class="eyebrow">02 / SECURITY INTELLIGENCE</div>
+                        <h2>Analysis report<span>.</span></h2>
+                        <p>Evidence-based results from the detection engine.</p>
+                    </div>
+
+                    <div class="report-tag">
+                        <i data-lucide="file-check"></i>
+                        SCAN COMPLETE
+                    </div>
+                </div>
+
+
+                <div class="results-grid">
+
+                    <div class="result-card risk-card">
+                        <div class="result-card-heading">
+                            THREAT ASSESSMENT
+                            <i data-lucide="activity"></i>
+                        </div>
+
+                        <div class="risk-circle" id="riskCircle">
+                            <div class="risk-inner">
+                                <strong id="riskScore">0</strong>
+                                <span>RISK SCORE</span>
+                            </div>
+                        </div>
+
+                        <div class="risk-level" id="riskLevel">LOW RISK</div>
+                        <p id="riskRecommendation">
+                            No matching suspicious patterns detected.
+                        </p>
+                    </div>
+
+
+                    <div class="result-card findings-card">
+
+                        <div class="result-card-heading">
+                            DETECTION SUMMARY
+                            <i data-lucide="scan-eye"></i>
+                        </div>
+
+                        <div class="finding-stat">
+                            <strong id="findingCount">0</strong>
+                            <span>Suspicious patterns detected</span>
+                        </div>
+
+                        <div class="category-list" id="categoryList">
+                            <div class="empty-category">
+                                No threat categories detected.
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HIGHLIGHTED CONTENT -->
+                <div class="result-card evidence-card">
+
+                    <div class="result-card-heading">
+                        CONTENT INTELLIGENCE
+                        <i data-lucide="file-search"></i>
+                    </div>
+
+                    <p class="evidence-description">
+                        Detected phrases are highlighted below.
+                        Review their context before taking action.
+                    </p>
+
+                    <div id="highlightedContent" class="highlighted-content"></div>
+
+                    <div class="legend">
+                        <span class="legend-threat"></span>
+                        Suspicious phrase
+                    </div>
+
+                </div>
+
+
+                <!-- RECOMMENDATION -->
+                <div class="recommendation-card">
+
+                    <div class="recommendation-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+
+                    <div>
+                        <span>RECOMMENDED ACTION</span>
+                        <p id="recommendationText">
+                            Review the analysis before using the content.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <button class="secondary-button rescan-button" id="rescanButton">
+                    <i data-lucide="refresh-cw"></i>
+                    Analyze another document
+                </button>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div>
+                    <strong>PROMPTGUARD<span>.</span></strong>
+                    <p>Protecting the integrity of AI instructions.</p>
+                </div>
+
+                <span>AI SECURITY / VERSION 1.0</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
